@@ -1,0 +1,105 @@
+{
+  "n_oof_predictions": 12960,
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+  ],
+  "n_subject_seed_groups": 45,
+  "predictions_per_subject_seed_unique": [
+    288
+  ],
+  "duplicate_subject_seed_epoch_rows": 0,
+  "balanced_support_per_class_each_subject_seed": true,
+  "probabilities_finite": true,
+  "max_probability_sum_absolute_error": 1.347725628875196e-07,
+  "subject_seed_metric_max_abs_diff_vs_export": {
+    "accuracy": 0.0,
+    "balanced_accuracy": 2.220446049250313e-16,
+    "macro_f1": 0.0
+  },
+  "subject_mean_metric_max_abs_diff_vs_export": {
+    "accuracy": 1.1102230246251565e-16,
+    "balanced_accuracy": 2.220446049250313e-16,
+    "macro_f1": 1.1102230246251565e-16
+  },
+  "fold_checks": {
+    "n_folds": 270,
+    "subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "seeds": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+    ],
+    "per_subject_seed_fold_counts_unique": [
+      6
+    ],
+    "inner_train_trials_unique": [
+      192
+    ],
+    "inner_validation_trials_unique": [
+      48
+    ],
+    "outer_refit_trials_unique": [
+      240
+    ],
+    "outer_test_trials_unique": [
+      48
+    ],
+    "validation_run_successor_mismatches": 0,
+    "best_epoch_equals_refit_epochs_all": true,
+    "inner_stop_reason_counts": {
+      "patience": 260,
+      "max_epochs": 10
+    },
+    "best_epoch_min": 37,
+    "best_epoch_max": 299,
+    "inner_epochs_ran_max": 300,
+    "history_fold_consistency_errors": 0,
+    "history_validation_rule_replayed": "best state updated only when val_loss improves by more than min_delta=1e-4"
+  },
+  "checkpoint_audit": {
+    "n_files": 270,
+    "all_state_dict_only": true,
+    "all_tensor_values_finite": true,
+    "unique_state_shapes": 1,
+    "tested_loads": 270,
+    "model_trainable_parameters": 3420,
+    "errors": [],
+    "layout_note": "Each archived checkpoint is a container with a single state_dict mapping; no model/run metadata is embedded inside the container, so fold/subject/seed identity is carried by directory and filename."
+  },
+  "group_mean_accuracy": 0.7033179012345678,
+  "group_sd_between_subjects_accuracy": 0.008672063747652404,
+  "n_subject_means_accuracy_ge_70_percent": 7,
+  "group_mean_macro_f1": 0.6963591002025358,
+  "group_sd_between_subjects_macro_f1": 0.00894919086755974,
+  "preprocessing_sidecar_paths_present": 0,
+  "preprocessing_sidecar_hashes_present": 0,
+  "raw_fif_file_hashes_available": false,
+  "interpretation": "metric and fold audit completed; provenance caveats are documented"
+}

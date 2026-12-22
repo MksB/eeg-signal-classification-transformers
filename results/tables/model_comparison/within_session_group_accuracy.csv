@@ -1,0 +1,6 @@
+model,mean_accuracy_percent,sd_between_subjects_pp,n_subjects,source_note
+Bandpower + LDA,53.551111,11.838007,9,M3 reference values rounded to 2 decimals
+Bandpower + SVM,42.824444,9.026798,9,M3 reference values rounded to 2 decimals
+CSP + LDA,60.302222,15.742912,9,M3 reference values rounded to 2 decimals
+CSP + SVM,60.223333,17.417630,9,M3 reference values rounded to 2 decimals
+EEGNet,70.331790,0.867206,9,mean of 5 EEGNet seeds within subject

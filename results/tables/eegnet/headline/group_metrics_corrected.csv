@@ -1,0 +1,4 @@
+metric,mean_across_9_subjects,sd_between_9_subjects_sample,n_subjects,n_seeds_per_subject,aggregation
+accuracy,0.7033179012,0.0086720637,9,5,"mean across seeds within each subject, then mean across subjects"
+balanced_accuracy,0.7033179012,0.0086720637,9,5,"mean across seeds within each subject, then mean across subjects"
+macro_f1,0.6963591002,0.0089491909,9,5,"mean across seeds within each subject, then mean across subjects"

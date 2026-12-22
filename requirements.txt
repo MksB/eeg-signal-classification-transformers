@@ -1,0 +1,9 @@
+# Python 3.10+
+mne
+moabb
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch

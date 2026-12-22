@@ -1,0 +1,4 @@
+metric,mean_within_subject_seed_sd,median_within_subject_seed_sd,min_within_subject_seed_sd,max_within_subject_seed_sd,sd_across_5_seed_group_means,interpretation
+accuracy,0.0194656134,0.0185365942,0.0105317715,0.0342326598,0.0055908089,"descriptive variability; seeds are repeated initializations, not independent subjects"
+balanced_accuracy,0.0194656134,0.0185365942,0.0105317715,0.0342326598,0.0055908089,"descriptive variability; seeds are repeated initializations, not independent subjects"
+macro_f1,0.0209730908,0.0201877777,0.0115192153,0.0384836429,0.0055417397,"descriptive variability; seeds are repeated initializations, not independent subjects"

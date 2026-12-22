@@ -1,0 +1,5 @@
+model,mean_accuracy_percent,sd_between_subjects_pp,source_precision_note
+Bandpower + LDA,53.55,11.84,Values transcribed from project M3 documentation; reported to 2 decimals; original M3 raw CSV not included in available M4.2 archive.
+Bandpower + SVM,42.82,9.03,Values transcribed from project M3 documentation; reported to 2 decimals; original M3 raw CSV not included in available M4.2 archive.
+CSP + LDA,60.3,15.74,Values transcribed from project M3 documentation; reported to 2 decimals; original M3 raw CSV not included in available M4.2 archive.
+CSP + SVM,60.22,17.42,Values transcribed from project M3 documentation; reported to 2 decimals; original M3 raw CSV not included in available M4.2 archive.

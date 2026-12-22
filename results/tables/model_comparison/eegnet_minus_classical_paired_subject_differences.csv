@@ -1,0 +1,5 @@
+comparison,mean_paired_difference_pp,sd_paired_difference_pp,median_paired_difference_pp,subjects_EEGNet_higher,subjects_classical_higher,ties
+EEGNet minus Bandpower + LDA,16.780679,11.547553,9.309444,9,0,0
+EEGNet minus Bandpower + SVM,27.507346,8.917605,29.099444,9,0,0
+EEGNet minus CSP + LDA,10.029568,15.417221,6.529444,5,4,0
+EEGNet minus CSP + SVM,10.108457,17.122822,4.099444,5,4,0

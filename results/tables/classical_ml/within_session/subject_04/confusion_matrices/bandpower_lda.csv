@@ -1,0 +1,5 @@
+true_label,left_hand,right_hand,feet,tongue
+left_hand,32,15,15,10
+right_hand,16,32,10,14
+feet,15,12,31,14
+tongue,8,10,18,36

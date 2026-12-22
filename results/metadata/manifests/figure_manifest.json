@@ -1,0 +1,335 @@
+{
+  "figure_count": 33,
+  "figures": [
+    {
+      "path": "figures/classical_ml/within_session/group/group_accuracy_mean_sd.png",
+      "title": "Classical group accuracy",
+      "caption": "Mean pooled out-of-fold accuracy for four classical pipelines. Error bars denote sample SD between the nine subjects.",
+      "scope": "Within-session LOGO; nine subjects.",
+      "source": "Re-rendered in English from subject_summary.csv.",
+      "size_bytes": 73533,
+      "sha256": "109f7bee62fb6b010173ca6ca6021ee76cd765391eb045b7bd86ab9b6a99c099",
+      "asset_type": "derived_figure"
+    },
+    {
+      "path": "figures/classical_ml/within_session/group/subject_accuracy_by_model.png",
+      "title": "Classical accuracy by subject",
+      "caption": "Each line shows one classical model; points are the subject-level pooled out-of-fold accuracies.",
+      "scope": "Within-session LOGO; nine subjects.",
+      "source": "Re-rendered in English from subject_summary.csv.",
+      "size_bytes": 261085,
+      "sha256": "5adfce7dc8c0e4ff325b19fdbb06bf26afc93c5dc39543935de876d487335728",
+      "asset_type": "derived_figure"
+    },
+    {
+      "path": "figures/classical_ml/within_session/per_subject/subject_01_confusion_matrices.png",
+      "title": "Subject 01 classical confusion matrices",
+      "caption": "Four confusion matrices for Bandpower+LDA, Bandpower+SVM, CSP+LDA and CSP+SVM. Counts aggregate the six held-out runs for this subject.",
+      "scope": "Within-session LOGO; subject-specific.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 182575,
+      "sha256": "f69ed8cb55afa7bc95f9e9a6c43b1b8e4e9159939d8aa6ef380cb91edd92bb2b",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/classical_ml/within_session/per_subject/subject_02_confusion_matrices.png",
+      "title": "Subject 02 classical confusion matrices",
+      "caption": "Four confusion matrices for Bandpower+LDA, Bandpower+SVM, CSP+LDA and CSP+SVM. Counts aggregate the six held-out runs for this subject.",
+      "scope": "Within-session LOGO; subject-specific.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 190629,
+      "sha256": "139f3b2c76c4ed61e14c87ab0d23b2d0d9731dde108d45041ab7e38685ff112e",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/classical_ml/within_session/per_subject/subject_03_confusion_matrices.png",
+      "title": "Subject 03 classical confusion matrices",
+      "caption": "Four confusion matrices for Bandpower+LDA, Bandpower+SVM, CSP+LDA and CSP+SVM. Counts aggregate the six held-out runs for this subject.",
+      "scope": "Within-session LOGO; subject-specific.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 182736,
+      "sha256": "995395bfbc894204d076f87143be3d52f17dc6b69be7e82f0b9ea8cd52f1c049",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/classical_ml/within_session/per_subject/subject_04_confusion_matrices.png",
+      "title": "Subject 04 classical confusion matrices",
+      "caption": "Four confusion matrices for Bandpower+LDA, Bandpower+SVM, CSP+LDA and CSP+SVM. Counts aggregate the six held-out runs for this subject.",
+      "scope": "Within-session LOGO; subject-specific.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 184761,
+      "sha256": "ec35a28e8225c5002a6aa8f863620d0b8af88afaaa2e0c144fdfb52d6f12d8e6",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/classical_ml/within_session/per_subject/subject_05_confusion_matrices.png",
+      "title": "Subject 05 classical confusion matrices",
+      "caption": "Four confusion matrices for Bandpower+LDA, Bandpower+SVM, CSP+LDA and CSP+SVM. Counts aggregate the six held-out runs for this subject.",
+      "scope": "Within-session LOGO; subject-specific.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 186182,
+      "sha256": "9c4414acd1d49b1a361de6ce9b502f1dca3fa0a4ccc4ef937392f5bc5e322aca",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/classical_ml/within_session/per_subject/subject_06_confusion_matrices.png",
+      "title": "Subject 06 classical confusion matrices",
+      "caption": "Four confusion matrices for Bandpower+LDA, Bandpower+SVM, CSP+LDA and CSP+SVM. Counts aggregate the six held-out runs for this subject.",
+      "scope": "Within-session LOGO; subject-specific.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 190619,
+      "sha256": "2d312be789e82d16bbb568d443a8b0b1ec0427786a51e7c9385e5bc7af962407",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/classical_ml/within_session/per_subject/subject_07_confusion_matrices.png",
+      "title": "Subject 07 classical confusion matrices",
+      "caption": "Four confusion matrices for Bandpower+LDA, Bandpower+SVM, CSP+LDA and CSP+SVM. Counts aggregate the six held-out runs for this subject.",
+      "scope": "Within-session LOGO; subject-specific.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 176971,
+      "sha256": "1070ecb8ff5882ed84b0d647c4a368ccc7b8fc042510f2645714b173dc341dbe",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/classical_ml/within_session/per_subject/subject_08_confusion_matrices.png",
+      "title": "Subject 08 classical confusion matrices",
+      "caption": "Four confusion matrices for Bandpower+LDA, Bandpower+SVM, CSP+LDA and CSP+SVM. Counts aggregate the six held-out runs for this subject.",
+      "scope": "Within-session LOGO; subject-specific.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 180020,
+      "sha256": "f699f86db50abb8ff44fbec6b8c934e1286ea1bf1fd8d18c92e48bc4b6543398",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/classical_ml/within_session/per_subject/subject_09_confusion_matrices.png",
+      "title": "Subject 09 classical confusion matrices",
+      "caption": "Four confusion matrices for Bandpower+LDA, Bandpower+SVM, CSP+LDA and CSP+SVM. Counts aggregate the six held-out runs for this subject.",
+      "scope": "Within-session LOGO; subject-specific.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 177315,
+      "sha256": "32b6986453250ae9dc4d99787b18dc470bed76352917adfd634553bbfe8172bd",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/classical_ml/cross_session/cross_session_confusion_matrices.png",
+      "title": "Classical cross-session confusion matrices",
+      "caption": "Pooled confusion matrices for the four classical models across nine subjects. The training session is 0train and the test session is 1test.",
+      "scope": "Cross-session; nine subjects.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 283049,
+      "sha256": "7b45092673086c65a9a156a486f6d508c35822a62fca5fa905a470490c02e57e",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/classical_ml/cross_session/within_vs_cross_session_accuracy.png",
+      "title": "Within-session versus cross-session accuracy",
+      "caption": "Bars show group mean and sample SD; points show subject-level accuracy for each protocol. A 25% chance reference is shown for the four-class task.",
+      "scope": "Classical models; 0train within-session LOGO versus 0train-to-1test cross-session.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 174658,
+      "sha256": "f26470d7fac4e4bd57943f78eeefbcb47906084a1b72a1730a0c41882ea6ccc4",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/subject_level/subject_01/csp_patterns_first_run.png",
+      "title": "Subject 1 CSP patterns for selected run",
+      "caption": "CSP spatial patterns from subject 1 in the selected 0train data. Use the companion CSV for the numeric channel-by-component values.",
+      "scope": "Subject-level CSP interpretability.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 635106,
+      "sha256": "9ec4b005958b9dbcc157a0d2d767dd888592ca0a6e30a2cc20190515669a8acc",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/subject_level/subject_01/component_power_by_class.png",
+      "title": "Subject 1 component power by class",
+      "caption": "Component power summaries split by motor-imagery class for the selected subject/run.",
+      "scope": "Subject-level CSP interpretability.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 117929,
+      "sha256": "9956cf27a851fcfa109a6cc3287ba95dd8aec25a4e993c79aab34a2accda7615",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/subject_level/subject_01/csp_patterns_raw.png",
+      "title": "Subject 01 raw CSP patterns",
+      "caption": "Four subject-specific CSP spatial patterns before cross-subject group alignment.",
+      "scope": "Subject-level CSP interpretability; raw component order.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 388977,
+      "sha256": "df5b27bb68ac0be7f916e5a2697b31d947b58bdc1c446e6b9275ebb12ddd733e",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/subject_level/subject_02/csp_patterns_raw.png",
+      "title": "Subject 02 raw CSP patterns",
+      "caption": "Four subject-specific CSP spatial patterns before cross-subject group alignment.",
+      "scope": "Subject-level CSP interpretability; raw component order.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 402755,
+      "sha256": "e88bcfe2882d6a82c4b10a952544d941618344315532d63c83b122da1569a766",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/subject_level/subject_03/csp_patterns_raw.png",
+      "title": "Subject 03 raw CSP patterns",
+      "caption": "Four subject-specific CSP spatial patterns before cross-subject group alignment.",
+      "scope": "Subject-level CSP interpretability; raw component order.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 385147,
+      "sha256": "5f1681e176e33d625d8ba25a2e8ddd43aa8b0c462f4ded0529326e127cdd6a95",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/subject_level/subject_04/csp_patterns_raw.png",
+      "title": "Subject 04 raw CSP patterns",
+      "caption": "Four subject-specific CSP spatial patterns before cross-subject group alignment.",
+      "scope": "Subject-level CSP interpretability; raw component order.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 355289,
+      "sha256": "b25483e683fd08553b7f28c21c6f01821083c0f2740baadb81cbb22f3b4ef581",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/subject_level/subject_05/csp_patterns_raw.png",
+      "title": "Subject 05 raw CSP patterns",
+      "caption": "Four subject-specific CSP spatial patterns before cross-subject group alignment.",
+      "scope": "Subject-level CSP interpretability; raw component order.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 402281,
+      "sha256": "27a62d37375a50531776fa2dcea792fa8587d0d607e58857a35e012574ab9fe6",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/subject_level/subject_06/csp_patterns_raw.png",
+      "title": "Subject 06 raw CSP patterns",
+      "caption": "Four subject-specific CSP spatial patterns before cross-subject group alignment.",
+      "scope": "Subject-level CSP interpretability; raw component order.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 405216,
+      "sha256": "eb83e8cd0e71c5f99d9b364dffbdd03910a8cad2ea15252e3859215c0075f4c8",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/subject_level/subject_07/csp_patterns_raw.png",
+      "title": "Subject 07 raw CSP patterns",
+      "caption": "Four subject-specific CSP spatial patterns before cross-subject group alignment.",
+      "scope": "Subject-level CSP interpretability; raw component order.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 386508,
+      "sha256": "c160bdc7d8c1772b340579ea534a28d85216682f3a08a5cac7a89b7513e1efc3",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/subject_level/subject_08/csp_patterns_raw.png",
+      "title": "Subject 08 raw CSP patterns",
+      "caption": "Four subject-specific CSP spatial patterns before cross-subject group alignment.",
+      "scope": "Subject-level CSP interpretability; raw component order.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 376995,
+      "sha256": "ce6421b8bdf1dd2deb058bdc1388e9a3659881ef85d4fa5b44c7fe73cc190920",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/subject_level/subject_09/csp_patterns_raw.png",
+      "title": "Subject 09 raw CSP patterns",
+      "caption": "Four subject-specific CSP spatial patterns before cross-subject group alignment.",
+      "scope": "Subject-level CSP interpretability; raw component order.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 368980,
+      "sha256": "329b7ef8496e92e4509db646f4814a29e523fa57967dc52b4b08284889a53bc0",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/group_level/all_subjects_aligned_csp_topomaps.png",
+      "title": "Aligned CSP topographies across subjects",
+      "caption": "Subject-level maps after component matching and sign alignment; use alignment tables for the component correspondence.",
+      "scope": "Group-level CSP interpretability.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 2444567,
+      "sha256": "7ee8cbd8cfcc074d9b2a16060477ec1d9fb9a48341ab605773728497dad27b7e",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/group_level/group_mean_csp_topomaps.png",
+      "title": "Group mean CSP topographies",
+      "caption": "Mean normalized scalp patterns for the aligned group components.",
+      "scope": "Group-level CSP interpretability.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 371781,
+      "sha256": "6d755b8db7cdc3b7de278d1515d31fe0ba854b0663cdc901920432430c994d61",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/group_level/group_sd_csp_topomaps.png",
+      "title": "Group SD CSP topographies",
+      "caption": "Across-subject standard deviation of normalized aligned scalp patterns.",
+      "scope": "Group-level CSP interpretability.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 527132,
+      "sha256": "db0f00498234b6aad1ff0c1e5c8d213d8239d6269abe2956b39d565f174fe3e5",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/csp_interpretability/group_level/pairwise_csp_topography_similarity.png",
+      "title": "Pairwise CSP topography similarity",
+      "caption": "Pairwise absolute correlation between matched subject topographies; values describe topographic similarity, not classification accuracy.",
+      "scope": "Group-level CSP interpretability.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 202308,
+      "sha256": "da0033a4481c928dd0c043f44588ead4bed741114a948b215630bb84e8e71eb9",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/eegnet/training/m4_1_preliminary_training_curves.png",
+      "title": "Preliminary M4.1 training curves",
+      "caption": "Training and validation loss traces for three preliminary seeds. These curves are separate from the final M4.2 cross-validated benchmark.",
+      "scope": "Preliminary EEGNet training.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 108880,
+      "sha256": "218204e275f55bb48416b5b83ff266022f8f9f8405c2966d78924c60e19d0f7b",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/eegnet/training/m4_2_mean_inner_validation_loss_by_epoch.png",
+      "title": "M4.2 mean inner-validation loss",
+      "caption": "Mean inner-validation loss across folds by epoch. The number of contributing folds decreases at later epochs, so the tail should not be read as a single fold learning curve.",
+      "scope": "Final EEGNet M4.2 inner validation.",
+      "source": "Supplied PNG unless otherwise noted",
+      "size_bytes": 23784,
+      "sha256": "99224786029f12175e414782b45fff31dec717986481d7803a6ecfa78aae1359",
+      "asset_type": "original_figure"
+    },
+    {
+      "path": "figures/eegnet/evaluation/pooled_confusion_matrix.png",
+      "title": "EEGNet pooled confusion matrix",
+      "caption": "Row-normalized pooled confusion matrix; each row is normalized within the corresponding true class. The pooled predictions combine nine subjects and five initializations.",
+      "scope": "Final EEGNet M4.2; nine subjects, five seeds.",
+      "source": "Re-rendered in English from eegnet_pooled_confusion_matrix_normalized.csv.",
+      "size_bytes": 135669,
+      "sha256": "b4d0676ce1ae2c3d2c000d89b06d41b7b22a3aaba7cfc41825462bc114dd5fa1",
+      "asset_type": "derived_figure"
+    },
+    {
+      "path": "figures/eegnet/evaluation/subject_accuracy_by_seed.png",
+      "title": "EEGNet accuracy by subject and seed",
+      "caption": "Accuracy for each subject across the five training initializations. The dashed 70% line is a project target, not a universal model-quality threshold.",
+      "scope": "Final EEGNet M4.2; nine subjects, five seeds.",
+      "source": "Re-rendered in English from eegnet_subject_seed_metrics.csv.",
+      "size_bytes": 229261,
+      "sha256": "f637b564599c32c3a09681ffc08d214daa3c78d5f54abecc08530db73e27ed8f",
+      "asset_type": "derived_figure"
+    },
+    {
+      "path": "figures/model_comparison/within_session_classical_vs_eegnet_accuracy.png",
+      "title": "Classical models versus EEGNet",
+      "caption": "Group means and between-subject sample SDs are shown with subject-level values. EEGNet subject values average five seeds; classical reference values are rounded to two decimals.",
+      "scope": "Within-session comparison; nine subjects.",
+      "source": "Re-rendered in English from comparison tables.",
+      "size_bytes": 125840,
+      "sha256": "5fc8c18add68ba49ce979a23d8452a3dce967d0bb78a1b0f41824a96e4a8a672",
+      "asset_type": "derived_figure"
+    }
+  ]
+}

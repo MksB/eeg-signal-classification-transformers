@@ -1,0 +1,33 @@
+{
+  "dataset": "BNCI2014_001 / BCI Competition IV Dataset 2a",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "session": "0train",
+  "evaluation": "within-subject Leave-One-Run-Out; six held-out run folds per subject",
+  "models": [
+    "bandpower_lda",
+    "bandpower_svm",
+    "csp_lda",
+    "csp_svm"
+  ],
+  "n_csp_components": 4,
+  "class_order": [
+    "left_hand",
+    "right_hand",
+    "feet",
+    "tongue"
+  ],
+  "preprocessing": "same preprocessed M2 epochs as Milestone 3",
+  "pipeline_note": "CSP and StandardScaler are fit inside each training fold",
+  "subject_aggregation": "mean and standard deviation across subject-level pooled OOF accuracies",
+  "not_cross_subject": true
+}

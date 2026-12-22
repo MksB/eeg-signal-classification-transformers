@@ -1,0 +1,5 @@
+model,accuracy_mean_percent,accuracy_sd_between_subjects_pp,macro_f1_mean_percent,macro_f1_sd_between_subjects_pp,scope,source_precision_note
+Bandpower + LDA,52.43,13.68,51.4,13.79,"Classical models only; training 0train, testing 1test.",Values transcribed from project documentation; reported to 2 decimals; original M3 cross-session raw CSV not included in available archives.
+Bandpower + SVM,43.67,11.29,42.17,11.07,"Classical models only; training 0train, testing 1test.",Values transcribed from project documentation; reported to 2 decimals; original M3 cross-session raw CSV not included in available archives.
+CSP + LDA,57.95,12.85,54.78,14.72,"Classical models only; training 0train, testing 1test.",Values transcribed from project documentation; reported to 2 decimals; original M3 cross-session raw CSV not included in available archives.
+CSP + SVM,56.87,11.42,53.6,13.0,"Classical models only; training 0train, testing 1test.",Values transcribed from project documentation; reported to 2 decimals; original M3 cross-session raw CSV not included in available archives.

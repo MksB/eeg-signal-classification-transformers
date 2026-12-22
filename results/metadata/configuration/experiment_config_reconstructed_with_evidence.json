@@ -1,0 +1,196 @@
+{
+  "milestone": "M4.2 EEGNet within-session LOGO benchmark",
+  "run_status": {
+    "complete_benchmark": true,
+    "subjects_completed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "base_seeds_completed": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+    ],
+    "elapsed_seconds_recorded": 6626.007874848,
+    "device": "cuda:0",
+    "gpu_name": "Tesla T4",
+    "pytorch_version": "2.14.1+cu130",
+    "pytorch_cuda_version": "13.0",
+    "save_checkpoints": true,
+    "evidence": "directly recorded in original experiment_config.json and run_summary.json"
+  },
+  "software_versions_not_recorded_in_original_run_config": {
+    "python_version": null,
+    "mne_version": null,
+    "numpy_version": null,
+    "pandas_version": null,
+    "scikit_learn_version": null,
+    "note": "These versions are not present in the original experiment_config.json or run_summary.json; do not infer them from the analysis container."
+  },
+  "evaluation": {
+    "session": "0train",
+    "protocol": "outer Leave-One-Run-Out, 6 folds per subject and seed",
+    "outer_test_trials_per_fold": 48,
+    "outer_train_trials_per_fold": 240,
+    "inner_validation_rule": "for outer run at sorted position i, next run (i+1 modulo 6) is validation; other four runs are inner training",
+    "inner_train_trials": 192,
+    "inner_validation_trials": 48,
+    "final_refit": "fresh model on all five outer training runs for inner-selected best epoch count",
+    "subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "base_seeds": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030
+    ],
+    "n_outer_folds": 270,
+    "n_inner_model_fits": 270,
+    "n_final_refits": 270,
+    "n_oof_predictions": 12960,
+    "evidence": "directly recorded in fold_summary.csv, run_summary.json and oof_predictions.csv; checked by independent audit"
+  },
+  "input": {
+    "per_subject_epochs": 288,
+    "tensor_shape": "(288, 1, 22, 751)",
+    "sampling_rate_hz": 250.0,
+    "tmin_seconds": 0.5,
+    "tmax_seconds": 3.5,
+    "n_channels": 22,
+    "class_order": [
+      "left_hand",
+      "right_hand",
+      "feet",
+      "tongue"
+    ],
+    "run_values": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "input_units": "microvolts; MNE data in volts multiplied by 1e6 in input adapter",
+    "dtype": "torch.float32",
+    "channel_names": [
+      "Fz",
+      "FC3",
+      "FC1",
+      "FCz",
+      "FC2",
+      "FC4",
+      "C5",
+      "C3",
+      "C1",
+      "Cz",
+      "C2",
+      "C4",
+      "C6",
+      "CP3",
+      "CP1",
+      "CPz",
+      "CP2",
+      "CP4",
+      "P1",
+      "Pz",
+      "P2",
+      "POz"
+    ],
+    "evidence": "directly recorded in input_validation.csv; signal tensor values not included in result archive"
+  },
+  "model": {
+    "name": "EEGNet-8,2 (project PyTorch implementation)",
+    "trainable_parameters": 3420,
+    "F1": 8,
+    "depth_multiplier_D": 2,
+    "F2": 16,
+    "temporal_kernel_samples": 125,
+    "spatial_kernel": [
+      22,
+      1
+    ],
+    "separable_depthwise_kernel_samples": 16,
+    "separable_pointwise_kernel": [
+      1,
+      1
+    ],
+    "n_classes": 4,
+    "dropout": 0.5,
+    "pooling_time_factors": [
+      4,
+      8
+    ],
+    "spatial_max_norm": 1.0,
+    "classifier_max_norm": 0.25,
+    "evidence": "parameter count/model shapes are supported by checkpoints; non-parametric details such as dropout and pooling are from the supplied model-source snapshot, not fully stored in original run config"
+  },
+  "training": {
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "loss": "CrossEntropyLoss",
+    "batch_size": 32,
+    "max_epochs": 300,
+    "early_stopping_patience": 30,
+    "min_delta": 0.0001,
+    "gradient_clip_norm": 1.0,
+    "adam_betas": [
+      0.9,
+      0.999
+    ],
+    "adam_eps": 1e-08,
+    "adam_weight_decay": 0.0,
+    "training_loader_shuffle": true,
+    "validation_loader_shuffle": false,
+    "data_loader_num_workers": 0,
+    "drop_last": false,
+    "evidence": "values in the reviewed M4.2 runner source snapshot; original experiment_config.json omitted these values. Exact run-script identity is not proven by this result archive."
+  },
+  "seed_derivation": {
+    "fold_base": "base_seed + subject*100000 + (outer_fold_index_zero_based)*1000",
+    "inner_model_seed_offset": 11,
+    "final_refit_seed_offset": 29,
+    "data_loader_seed_offsets": {
+      "inner_train": 101,
+      "inner_validation": 202,
+      "final_refit": 303
+    },
+    "evidence": "verified against inner_random_seed/final_random_seed columns in fold_summary.csv and reviewed source snapshot"
+  },
+  "classical_reference": {
+    "within_session_models": [
+      "Bandpower + LDA",
+      "Bandpower + SVM",
+      "CSP + LDA",
+      "CSP + SVM"
+    ],
+    "source": "M3 subject-level accuracy results carried forward in project conversation/summary; M3 raw CSV was not part of M4.2 ZIP",
+    "precision": "rounded to two decimal percentage points"
+  },
+  "limitations": [
+    "Original experiment_config.json is incomplete and does not contain optimizer, learning rate, batch size, max epochs, patience, min_delta or gradient clipping.",
+    "Original input_validation.csv has blank preprocessing_config_path and preprocessing_config_sha256 for all nine subjects.",
+    "Source FIF files are not included in M4.2 result ZIP; their SHA-256 checksums cannot be computed from this archive.",
+    "The reference runner source snapshot has checkpoint naming and checkpoint payload layout that differ from the actual archived checkpoints (actual checkpoints are bare state_dict files named fold_1.pt etc.); exact source-code identity of the executed run cannot be proven from the archive alone.",
+    "The M3 classical subject-level accuracy values used for plotting are rounded to two decimals and the raw M3 CSV is not included in the M4.2 ZIP."
+  ]
+}

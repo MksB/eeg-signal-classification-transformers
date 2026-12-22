@@ -1,0 +1,30 @@
+{
+  "milestone": "4.2",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+  ],
+  "save_checkpoints": true,
+  "device": "cuda:0",
+  "gpu_name": "Tesla T4",
+  "pytorch_version": "2.14.1+cu130",
+  "pytorch_cuda_version": "13.0",
+  "model": {
+    "expected_trainable_parameters": 3420
+  },
+  "complete_benchmark": true
+}
