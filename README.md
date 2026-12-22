@@ -1,6 +1,8 @@
-# EEG Motor-Imagery Classification: Classical ML vs. EEGNet
+# EEG Motor Imagery Classification: Classical Machine Learning vs. EEGNet
 
-The analysis does not claim to be generalizable.
+*An empirical comparison of classical machine learning approaches and EEGNet using within-subject, leave-one-run-out cross-validation.*
+
+**Scope and limitations:** The findings are specific to the dataset and evaluation protocols used in this study. Cross-subject generalization and real-time BCI performance were not evaluated. Cross-session evaluation was conducted for classical models only, not EEGNet.
 
 **Can a compact neural network learn useful EEG representations better than hand-crafted features?**  
 This project explores that question by comparing four classical machine-learning pipelines with **EEGNet**, a compact convolutional neural network, on a four-class motor-imagery task.
